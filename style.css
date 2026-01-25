@@ -571,3 +571,32 @@ footer {
 .top-center span {
   margin: 0 0.4rem;
 }
+
+/* CONTACT INFO CARD */
+.contact-info-card {
+  background: rgba(255,255,255,0.9);
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  animation: fadeUp 0.8s ease;
+}
+
+.contact-info-list {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info-list li {
+  margin: 15px 0;
+  font-size: 16px;
+}
+
+.contact-info-list a {
+  color: #1E90FF;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-info-list a:hover {
+  text-decoration: underline;
+}
