@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ | Destiny MY</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP INFO BAR -->
+<div class="top-bar">
+  <div class="top-left">
+    <a href="login.html" id="loginLink">Login</a>
+  </div>
+
+  <div class="top-center">
+    <span id="dayDate"></span>
+    <span id="clock"></span>
+  </div>
+
+  <div class="top-right">
+    <button id="themeToggle">🌙</button>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+<nav class="navbar">
+  <div class="logo"><a href="index.html">Destiny MY</a></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="testimonials.html">Testimonials</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>  </ul>
+
+  </ul>
+  <div class="nav-right">
+    <input type="text" placeholder="Search destinations...">
+  </div>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Frequently Asked Questions</h1>
+  <p>Find answers to common questions about traveling in Malaysia.</p>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="faq-section">
+  <div class="faq-container">
+
+    <div class="accordion">1. How do I search for a destination?</div>
+    <div class="panel">
+      <p>You can use the search bar on the top right corner of any page.</p>
+      <ul>
+        <li>Type the name of the state or city.</li>
+        <li>Click the search button or press Enter.</li>
+        <li>The relevant page will load automatically.</li>
+      </ul>
+    </div>
+
+    <div class="accordion">2. Are the prices listed for attractions fixed?</div>
+    <div class="panel">
+      <p>The prices are indicative and may vary based on season or promotions.</p>
+      <ol>
+        <li>Check official attraction websites.</li>
+        <li>Look for seasonal discounts or promotions.</li>
+        <li>Prices may change for special events.</li>
+      </ol>
+    </div>
+
+    <div class="accordion">3. Can I book hotels through this website?</div>
+    <div class="panel">
+      <p>Currently, we provide hotel recommendations only.</p>
+      <ul>
+        <li>Prices, ratings, and maps are provided for reference.</li>
+        <li>Click on the hotel map to open Google Maps for directions.</li>
+        <li>Booking must be done on official hotel websites or booking platforms.</li>
+      </ul>
+    </div>
+
+    <div class="accordion">4. How do I use dark and light mode?</div>
+    <div class="panel">
+      <p>Click the moon/sun button on the navbar to toggle modes.</p>
+      <ol>
+        <li>🌙 = Dark Mode</li>
+        <li>☀️ = Light Mode</li>
+        <li>Preferences are saved until you reload the page.</li>
+      </ol>
+    </div>
+
+    <div class="accordion">5. Can I listen to background music on the site?</div>
+    <div class="panel">
+      <p>Yes, we provide optional background sound for a better experience.</p>
+      <ul>
+        <li>Look for the sound icon on the bottom corner.</li>
+        <li>Click to play/pause music.</li>
+        <li>Volume can be adjusted using your device controls.</li>
+      </ul>
+    </div>
+
+    <div class="accordion">6. How do I contact you for inquiries?</div>
+    <div class="panel">
+      <p>You can reach us via the Contact page.</p>
+      <ol>
+        <li>Fill out the contact form with your details.</li>
+        <li>Write your message or inquiry clearly.</li>
+        <li>Submit the form and we will respond as soon as possible.</li>
+      </ol>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© <span id="year"></span> Destiny MY. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js" defer></script>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

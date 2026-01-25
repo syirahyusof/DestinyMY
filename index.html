@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destiny MY | Explore Malaysia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP INFO BAR -->
+<div class="top-bar">
+  <div class="top-left">
+    <a href="login.html" id="loginLink">Login</a>
+  </div>
+
+  <div class="top-center">
+    <span id="dayDate"></span>
+    <span id="clock"></span>
+  </div>
+
+  <div class="top-right">
+    <button id="themeToggle">🌙</button>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+<nav class="navbar">
+  <div class="logo"><a href="index.html">Destiny MY</a></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="testimonials.html">Testimonials</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <input type="text" placeholder="Search destinations..." id="searchBar">
+
+  </div>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Welcome to Destiny MY</h1>
+  <p>Explore the beauty of Malaysia – attractions, food, hotels, and much more!</p>
+</section>
+
+<!-- ===== FEATURED STATES / BLOG ===== -->
+<section class="featured-states">
+  <h2>Explore Malaysian States</h2>
+  <p>Click on a state to read more about attractions, food, and hotels.</p>
+  
+  <div class="states-grid">
+
+    <!-- Example: Add all 16 states / territories -->
+    <div class="state-card">
+      <img src="johor.jpg" alt="Johor">
+      <h3>Johor</h3>
+      <a href="johor.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="melaka.jpg" alt="Melaka">
+      <h3>Melaka</h3>
+      <a href="melaka.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="kedah.jpg" alt="Kedah">
+      <h3>Kedah</h3>
+      <a href="kedah.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="kelantan.jpg" alt="Kelantan">
+      <h3>Kelantan</h3>
+      <a href="kelantan.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="negeri-sembilan.jpg" alt="Negeri Sembilan">
+      <h3>Negeri Sembilan</h3>
+      <a href="negeri-sembilan.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="pahang.jpg" alt="Pahang">
+      <h3>Pahang</h3>
+      <a href="pahang.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="perlis.jpg" alt="Perlis">
+      <h3>Perlis</h3>
+      <a href="perlis.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="perak.jpg" alt="Perak">
+      <h3>Perak</h3>
+      <a href="perak.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="pulau-pinang.jpg" alt="Pulau Pinang">
+      <h3>Pulau Pinang</h3>
+      <a href="pulau-pinang.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="sabah.jpg" alt="Sabah">
+      <h3>Sabah</h3>
+      <a href="sabah.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="sarawak.jpg" alt="Sarawak">
+      <h3>Sarawak</h3>
+      <a href="sarawak.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="selangor.jpg" alt="Selangor">
+      <h3>Selangor</h3>
+      <a href="selangor.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="terengganu.jpg" alt="Terengganu">
+      <h3>Terengganu</h3>
+      <a href="terengganu.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="kuala-lumpur.jpg" alt="Kuala Lumpur">
+      <h3>Kuala Lumpur</h3>
+      <a href="kuala-lumpur.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="putrajaya.jpg" alt="Putrajaya">
+      <h3>Putrajaya</h3>
+      <a href="putrajaya.html" class="read-more-btn">Read More</a>
+    </div>
+    <div class="state-card">
+      <img src="labuan.jpg" alt="Labuan">
+      <h3>Labuan</h3>
+      <a href="labuan.html" class="read-more-btn">Read More</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© <span id="year"></span> Destiny MY. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js" defer></script>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// ===== OPTIONAL: SEARCH FUNCTION =====
+const searchBar = document.getElementById('searchBar');
+searchBar.addEventListener('keyup', function(){
+  const filter = searchBar.value.toLowerCase();
+  const cards = document.querySelectorAll('.state-card');
+  cards.forEach(card => {
+    const stateName = card.querySelector('h3').textContent.toLowerCase();
+    if(stateName.includes(filter)){
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+});
+</script>
+</body>
+</html>
