@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testimonials | Destiny MY</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP INFO BAR -->
+<div class="top-bar">
+  <div class="top-left">
+    <a href="login.html" id="loginLink">Login</a>
+  </div>
+
+  <div class="top-center">
+    <span id="dayDate"></span>
+    <span id="clock"></span>
+  </div>
+
+  <div class="top-right">
+    <button id="themeToggle">🌙</button>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<header>
+<nav class="navbar">
+  <div class="logo"><a href="index.html">Destiny MY</a></div>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="testimonials.html">Testimonials</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="contact.html">Contact</a></li>  </ul>
+  <div class="nav-right">
+    <input type="text" placeholder="Search destinations...">
+  </div>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Testimonials</h1>
+  <p>Hear what our visitors say about their travel experiences with Destiny MY.</p>
+</section>
+
+<!-- TESTIMONIALS GRID -->
+<section class="testimonials">
+  <div class="testimonial-grid">
+
+    <div class="testimonial-card">
+      <h3>Sarah</h3>
+      <p>⭐⭐⭐⭐⭐</p>
+      <p><i>"Amazing website! Found all the info I needed for my Malaysia trip. Highly recommended!"</p></i>
+    </div>
+
+    <div class="testimonial-card">
+      <h3>Ali</h3>
+      <p>⭐⭐⭐⭐</p>
+      <p><i>"Great insights about attractions and food. Loved the maps and videos."</p></i>
+    </div>
+
+    <div class="testimonial-card">
+      <h3>Nur</h3>
+      <p>⭐⭐⭐⭐⭐</p>
+      <p><i>"The food recommendations were spot on! Flip cards make it so interactive."</p></i>
+    </div>
+
+    <div class="testimonial-card">
+      <h3>Hafiz</h3>
+      <p>⭐⭐⭐⭐</p>
+      <p><i>"Easy to navigate, very informative, and visually stunning. Love the dark mode!"</p></i>
+    </div>
+
+    <div class="testimonial-card">
+      <h3>Amira</h3>
+      <p>⭐⭐⭐⭐⭐</p>
+      <p><i>"Detailed attraction info with videos and maps helped me plan my trip perfectly."</p></i>
+    </div>
+
+    <div class="testimonial-card">
+      <h3>Faris</h3>
+      <p>⭐⭐⭐⭐</p>
+      <p><i>"The blog section is amazing, especially the flip card food section. Very interactive!"</p></i>
+    </div>
+
+    <div class="testimonial-card">
+      <h3>Liyana</h3>
+      <p>⭐⭐⭐⭐⭐</p>
+      <p><i>"Love the modern design and smooth animations. Makes browsing fun!"</p></i>
+    </div>
+
+    <div class="testimonial-card">
+      <h3>Imran</h3>
+      <p>⭐⭐⭐⭐</p>
+      <p><i>"The site is very user-friendly. Maps and hotel info are very useful."</p></i>
+    </div>
+
+    <div class="testimonial-card">
+      <h3>Siti</h3>
+      <p>⭐⭐⭐⭐⭐</p>
+      <p><i>"Absolutely love the color theme and rounded cards. It’s visually appealing."</p></i>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© <span id="year"></span> Destiny MY. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js" defer></script>
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
